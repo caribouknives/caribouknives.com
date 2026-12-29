@@ -1,0 +1,8 @@
+# DRAFT PREVIEW: keep crawlers out until the site launches.
+# To launch, replace this file with the commented rules below.
+User-agent: *
+Disallow: /
+
+# User-agent: *
+# Allow: /
+# Sitemap: https://www.caribouknives.com/sitemap.xml
